@@ -1,0 +1,25 @@
+# ============================================================
+# industry-insight-assistant — .gitignore
+# ============================================================
+
+# 备份目录与散落备份文件
+.bak/
+*.bak
+*.bak.*
+SKILL.md.bak.*
+SKILL.en.md.bak.*
+
+# Python / 编辑器
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# 发版打包产物（GitHub Releases 单独挂载）
+*.zip
+
+# 协议迁移脚本（一次性工具，不需进源码仓库）
+.migrate_*.py
+migrate_*.py

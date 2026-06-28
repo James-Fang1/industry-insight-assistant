@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小家电行业洞察简报 · 2026-06-20 ~ 2026-06-26</title>
+<style>
+:root{
+  --bg:#0d0f18; --bg2:#141728; --bg3:#1c2035; --border:rgba(255,255,255,0.07);
+  --purple:#7c5cfc; --purple2:#a78bfa; --cyan:#22d3ee;
+  --yellow:#fbbf24; --green:#34d399; --pink:#f472b6; --red:#f87171;
+  --text:#e2e8f0; --text2:#94a3b8; --text3:#64748b;
+  --radius:14px; --radius-sm:8px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--text);font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;line-height:1.7;font-size:14.5px}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--purple),var(--purple2));border-radius:3px}
+
+.wrap{max-width:1180px;margin:0 auto;padding:32px 28px 56px}
+
+/* ========== Header ========== */
+.header{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(ellipse 720px 320px at 18% 14%, rgba(124,92,252,0.22), transparent 60%),
+    radial-gradient(ellipse 620px 280px at 88% 88%, rgba(34,211,238,0.18), transparent 60%),
+    linear-gradient(135deg,var(--bg2),var(--bg3));
+  border:1px solid var(--border);border-radius:var(--radius);
+  padding:36px 36px 30px;margin-bottom:30px;
+}
+.header::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(124,92,252,0.06) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(124,92,252,0.06) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:radial-gradient(ellipse 90% 70% at 50% 30%, #000 40%, transparent 100%);
+}
+.badge{
+  position:relative;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(124,92,252,0.12);border:1px solid rgba(124,92,252,0.32);
+  color:var(--purple2);font-size:12px;font-weight:600;letter-spacing:.3px;
+  padding:6px 12px;border-radius:999px;margin-bottom:18px;
+}
+.badge .dot{width:6px;height:6px;border-radius:50%;background:var(--purple2);box-shadow:0 0 0 0 rgba(167,139,250,.7);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(167,139,250,.7)}70%{box-shadow:0 0 0 10px rgba(167,139,250,0)}100%{box-shadow:0 0 0 0 rgba(167,139,250,0)}}
+.h1{
+  position:relative;font-size:36px;font-weight:800;line-height:1.25;margin-bottom:12px;letter-spacing:.5px;
+  background:linear-gradient(135deg,#ffffff 0%,#a78bfa 50%,#22d3ee 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.subtitle{position:relative;color:var(--text2);font-size:14px;margin-bottom:22px}
+.subtitle b{color:var(--text);font-weight:600}
+.stats{position:relative;display:flex;flex-wrap:wrap;gap:10px}
+.stat-pill{
+  display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+  background:rgba(255,255,255,0.04);border:1px solid var(--border);
+  padding:8px 14px;border-radius:999px;font-size:13px;color:var(--text2);
+}
+.stat-pill b{color:var(--text);font-weight:600}
+.stat-pill .ico{font-size:14px}
+@media (max-width:480px){
+  .stat-pill{font-size:12px;padding:6px 10px;gap:5px}
+  .stat-pill .ico{font-size:12px}
+}
+
+/* ========== Section ========== */
+.section{margin-top:36px}
+.section-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-icon{
+  width:36px;height:36px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:18px;
+}
+.sec-icon.purple{background:rgba(124,92,252,0.14);color:var(--purple2)}
+.sec-icon.red{background:rgba(248,113,113,0.14);color:var(--red)}
+.sec-icon.cyan{background:rgba(34,211,238,0.14);color:var(--cyan)}
+.sec-num{font-size:13px;color:var(--text3);font-weight:700;letter-spacing:1.5px;margin-right:2px}
+.sec-title{font-size:19px;font-weight:700;color:var(--text)}
+.sec-count{margin-left:auto;font-size:12.5px;color:var(--text3);background:rgba(255,255,255,0.03);border:1px solid var(--border);padding:4px 10px;border-radius:999px}
+
+/* ========== 速览 news-card ========== */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.news-card{
+  position:relative;background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-sm);
+  padding:16px 18px 14px 22px;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease;
+}
+.news-card::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:2px;background:var(--purple)}
+.news-card.verified::before{background:var(--green)}
+.news-card:hover{transform:translateY(-2px);border-color:rgba(124,92,252,0.35);box-shadow:0 10px 30px -10px rgba(124,92,252,0.25)}
+.nc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
+.nc-title{font-size:15px;font-weight:600;color:var(--text);line-height:1.45}
+.nc-verify{flex-shrink:0;font-size:11px;color:var(--green);background:rgba(52,211,153,0.1);border:1px solid rgba(52,211,153,0.3);padding:2px 8px;border-radius:999px;font-weight:600;white-space:nowrap}
+.nc-desc{font-size:13px;color:var(--text2);margin:6px 0 10px;line-height:1.65}
+.nc-desc b{color:var(--text)}
+.nc-foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11.5px;color:var(--text3)}
+.nc-foot a{
+  color:var(--text2);text-decoration:none;background:rgba(255,255,255,0.04);
+  border:1px solid var(--border);padding:2px 8px;border-radius:999px;transition:.15s;
+}
+.nc-foot a:hover{color:var(--purple2);border-color:rgba(124,92,252,0.45);background:rgba(124,92,252,0.08)}
+.nc-date{margin-right:6px}
+.nc-tag{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;padding:2px 9px;border-radius:999px;margin-bottom:8px;letter-spacing:.2px}
+
+/* ========== 精选 top5-card ========== */
+.top5-grid{display:flex;flex-direction:column;gap:14px}
+.top5-card{
+  position:relative;background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);
+  padding:20px 22px 18px;display:grid;grid-template-columns:78px 1fr;gap:18px;align-items:flex-start;
+  transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;
+}
+.top5-card:hover{transform:translateY(-2px);border-color:rgba(124,92,252,0.35);box-shadow:0 12px 36px -12px rgba(124,92,252,0.28)}
+.t5-num{
+  font-size:62px;font-weight:900;line-height:1;letter-spacing:-2px;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.t5-num.gold{background-image:linear-gradient(135deg,#fbbf24,#f59e0b)}
+.t5-num.silver{background-image:linear-gradient(135deg,#e2e8f0,#94a3b8)}
+.t5-num.bronze{background-image:linear-gradient(135deg,#fb923c,#ea580c)}
+.t5-num.purple{background-image:linear-gradient(135deg,#a78bfa,#7c5cfc)}
+.t5-body{min-width:0}
+.t5-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.t5-title{font-size:17px;font-weight:700;color:var(--text);line-height:1.4}
+.tag-chip{font-size:11px;font-weight:600;padding:2px 9px;border-radius:999px;letter-spacing:.2px;display:inline-flex;align-items:center;gap:4px}
+.tag-policy{color:var(--purple2);background:rgba(124,92,252,0.12);border:1px solid rgba(124,92,252,0.32)}
+.tag-hot{color:var(--red);background:rgba(248,113,113,0.12);border:1px solid rgba(248,113,113,0.32)}
+.tag-fund{color:var(--yellow);background:rgba(251,191,36,0.12);border:1px solid rgba(251,191,36,0.32)}
+.tag-model{color:var(--cyan);background:rgba(34,211,238,0.12);border:1px solid rgba(34,211,238,0.32)}
+.tag-verify{color:var(--green);background:rgba(52,211,153,0.12);border:1px solid rgba(52,211,153,0.32)}
+.t5-desc{font-size:13.5px;color:var(--text2);line-height:1.75;margin:6px 0 12px}
+.t5-desc b{color:var(--text)}
+.t5-desc em{color:var(--purple2);font-style:normal;font-weight:600}
+.t5-data{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 12px;padding:12px 14px;background:linear-gradient(90deg,rgba(124,92,252,0.10),rgba(34,211,238,0.10));border:1px solid var(--border);border-radius:var(--radius-sm)}
+.t5-data .kv{font-size:12px;color:var(--text2);flex:1 1 140px;min-width:120px}
+.t5-data .kv b{display:block;color:var(--purple2);font-size:15px;font-weight:800;letter-spacing:.2px}
+.t5-data .kv.c b{color:var(--cyan)}
+.top5-links{display:flex;flex-wrap:wrap;gap:6px;font-size:11.5px}
+.top5-links a{color:var(--text2);text-decoration:none;background:rgba(255,255,255,0.04);border:1px solid var(--border);padding:3px 9px;border-radius:999px;transition:.15s}
+.top5-links a:hover{color:var(--cyan);border-color:rgba(34,211,238,0.45);background:rgba(34,211,238,0.08)}
+
+/* ========== 深度 deep-card ========== */
+.deep-card{
+  position:relative;background:linear-gradient(180deg,var(--bg2),var(--bg3));
+  border:1px solid var(--border);border-radius:var(--radius);
+  padding:26px 28px 22px 32px;overflow:hidden;margin-bottom:16px;
+}
+.deep-card::before{
+  content:'';position:absolute;left:0;top:24px;bottom:24px;width:4px;border-radius:3px;
+  background:linear-gradient(180deg,var(--cyan),var(--purple));
+}
+.deep-title{font-size:20px;font-weight:800;color:var(--text);line-height:1.4;margin-bottom:14px}
+.deep-block{margin-top:14px}
+.deep-label{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1px;padding:3px 10px;border-radius:6px;margin-bottom:8px}
+.deep-label.cyan{color:var(--cyan);background:rgba(34,211,238,0.1);border:1px solid rgba(34,211,238,0.3)}
+.deep-label.purple{color:var(--purple2);background:rgba(124,92,252,0.1);border:1px solid rgba(124,92,252,0.3)}
+.deep-summary{background:rgba(34,211,238,0.06);border:1px solid rgba(34,211,238,0.18);border-radius:var(--radius-sm);padding:14px 16px;color:var(--text);font-size:14px;line-height:1.7}
+.deep-summary b{color:var(--cyan)}
+.deep-long{font-size:14px;color:var(--text2);line-height:1.85}
+.deep-long p{margin-bottom:10px}
+.deep-long b{color:var(--text)}
+.deep-long em{color:var(--purple2);font-style:normal;font-weight:600}
+.deep-judge{margin-top:12px;background:rgba(124,92,252,0.08);border-left:3px solid var(--purple);border-radius:var(--radius-sm);padding:12px 16px;font-size:13.5px;color:var(--text);line-height:1.75}
+.deep-judge b{color:var(--purple2)}
+.deep-foot{margin-top:16px;display:flex;flex-wrap:wrap;gap:7px;font-size:11.5px}
+.deep-foot a{color:var(--text2);text-decoration:none;background:rgba(255,255,255,0.04);border:1px solid var(--border);padding:3px 10px;border-radius:999px;transition:.15s}
+.deep-foot a:hover{color:var(--cyan);border-color:rgba(34,211,238,0.45);background:rgba(34,211,238,0.08)}
+
+/* ========== Footer ========== */
+.footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--border);color:var(--text3);font-size:12.5px}
+.footer .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:8px}
+.footer b{color:var(--text2);font-weight:600}
+
+/* ========== Responsive ========== */
+@media (max-width:600px){
+  .wrap{padding:20px 14px 36px}
+  .header{padding:24px 20px 22px}
+  .h1{font-size:25px}
+  .news-grid{grid-template-columns:1fr}
+  .top5-card{grid-template-columns:1fr;gap:6px}
+  .t5-num{font-size:46px}
+  .deep-card{padding:22px 18px 18px 22px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ==================== Header ==================== -->
+  <header class="header">
+    <div class="badge"><span class="dot"></span>行业洞察助理 · 多源交叉验证</div>
+    <h1 class="h1">小家电 · 政策法规 × 行业动态 × 出海与竞争</h1>
+    <div class="subtitle">2026-06-20 ~ 2026-06-26 · <b>共 15 条</b> · 覆盖 <b>11 个主域</b>（同主域归一后）· 严谨度 <b>high</b></div>
+    <div class="stats">
+      <span class="stat-pill"><span class="ico">📰</span>资讯 <b>15 条</b></span>
+      <span class="stat-pill"><span class="ico">🚀</span>速览 <b>8</b> ｜精选 <b>4</b> ｜深度 <b>3</b></span>
+      <span class="stat-pill"><span class="ico">🔗</span>已验 <b>26 源</b> · 展示 <b>11 主域 / 15 链接</b></span>
+      <span class="stat-pill"><span class="ico">⏰</span>时间窗口 <b>7d</b></span>
+    </div>
+  </header>
+
+  <!-- ==================== 模块一·速览 ==================== -->
+  <section class="section">
+    <div class="section-head">
+      <span class="sec-icon purple">⚡</span>
+      <span class="sec-num">01</span>
+      <span class="sec-title">速览 · 3 分钟扫</span>
+      <span class="sec-count">8 条</span>
+    </div>
+
+    <div class="news-grid">
+
+      <!-- E1 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-policy">⚡ 政策 · 国补</span>
+        <div class="nc-head">
+          <div class="nc-title">发改委第三批 625 亿国补 6/30 前下达</div>
+          <span class="nc-verify">✅ 已验 5 源</span>
+        </div>
+        <p class="nc-desc">截至 <b>6/20</b>，以旧换新累计销售额破 <b>1 万亿</b>、惠及 <b>1.36 亿</b>人次，财政撬动比 <b>1 : 10.3</b>。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>央视/央广</div>
+      </div>
+
+      <!-- E2 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-policy">⚡ 政策 · AI+消费</span>
+        <div class="nc-head">
+          <div class="nc-title">8 部门《AI + 消费实施意见》落地</div>
+          <span class="nc-verify">✅ 已验 5 源</span>
+        </div>
+        <p class="nc-desc"><b>5 方面 17 条</b>，点名智能扫拖机器人、智能冰箱/厨房纳入"<b>好房子</b>"配置。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>商务部/新华网</div>
+      </div>
+
+      <!-- E3 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-hot">🔥 出口 · 海关</span>
+        <div class="nc-head">
+          <div class="nc-title">1-5 月家电出口额 +4.3%、对欧 +20%+</div>
+          <span class="nc-verify">✅ 已验 3 源</span>
+        </div>
+        <p class="nc-desc">家电出口量 <b>1.92 亿台</b>同比 <b>+4.1%</b>，冰箱 <b>+13.7%</b>、洗衣机 <b>+9.6%</b>；移动空调对欧 <b>+40%</b>、制冰机对欧 <b>+70%</b>。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>央视财经</div>
+      </div>
+
+      <!-- E4 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-policy">⚡ 政策 · 海外</span>
+        <div class="nc-head">
+          <div class="nc-title">欧盟 2026/382 法案 7/1 取消 150€ 免税</div>
+          <span class="nc-verify">✅ 已验 3 源</span>
+        </div>
+        <p class="nc-desc">每 HS 分类征 <b>3€</b>，<b>11/1</b> 起再加 <b>2€</b> 处理费；<b>46 亿件</b>低值包裹中 <b>91%</b> 来自中国。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>网易亿邦动力</div>
+      </div>
+
+      <!-- E5 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-hot">🔥 动态 · 清洁电器</span>
+        <div class="nc-head">
+          <div class="nc-title">石头科技 618 全渠道销额 +23%</div>
+          <span class="nc-verify">✅ 已验 5 源</span>
+        </div>
+        <p class="nc-desc">扫地机份额 <b>35.73%</b>、洗地机 <b>27.22%</b>；P20 Max 全平台 <b>32 万台</b>；线下 <b>+158%</b>、手持 <b>+421%</b>。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>新华网/中国日报</div>
+      </div>
+
+      <!-- E6 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-hot">🔥 动态 · 清洁电器</span>
+        <div class="nc-head">
+          <div class="nc-title">科沃斯集团 618 收官 40.2 亿、+23%</div>
+          <span class="nc-verify">✅ 已验 3 源</span>
+        </div>
+        <p class="nc-desc">滚筒活水洗地机器人占 <b>70%</b>，T90 系列 <b>29 万台</b>；添可洗地机线上线下双第一、芙万极客 <b>23 万台</b>、连续 <b>4 年</b>全球第一。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>中国日报/新浪</div>
+      </div>
+
+      <!-- E7 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-fund">💰 动态 · 财报</span>
+        <div class="nc-head">
+          <div class="nc-title">小熊电器 Q1 净利 -38.67%、可转债年报亮相</div>
+          <span class="nc-verify">✅ 已验 3 源</span>
+        </div>
+        <p class="nc-desc">Q1 营收 <b>12.39 亿 -6.14%</b>、归母净利 <b>0.7957 亿</b>；6/22 披露 2025 年营收 <b>52.3 亿 +9.92%</b>、净利 <b>3.93 亿 +36.40%</b>。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>证券之星/中经新闻网</div>
+      </div>
+
+      <!-- E8 -->
+      <div class="news-card verified">
+        <span class="nc-tag tag-hot">🔥 动态 · 新品</span>
+        <div class="nc-head">
+          <div class="nc-title">米家电压力锅 2 Pro 5L 6/25 预售</div>
+          <span class="nc-verify">✅ 已验 2 源</span>
+        </div>
+        <p class="nc-desc"><b>2200W IH</b>、0 氟涂层；首发 <b>899 元</b>、国补价 <b>721.65 元</b>、<b>7/1</b> 开售。</p>
+        <div class="nc-foot"><span class="nc-date">精选</span>凤凰/IT 之家</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 模块二·精选 ==================== -->
+  <section class="section">
+    <div class="section-head">
+      <span class="sec-icon red">🔥</span>
+      <span class="sec-num">02</span>
+      <span class="sec-title">精选 · 5 分钟看</span>
+      <span class="sec-count">4 条精选</span>
+    </div>
+
+    <div class="top5-grid">
+
+      <!-- 01 金 · HL-1 国补 -->
+      <div class="top5-card">
+        <div class="t5-num gold">01</div>
+        <div class="t5-body">
+          <div class="t5-head">
+            <div class="t5-title">第三批 625 亿国补落地，以旧换新累计破万亿、撬动比 1 : 10.3</div>
+            <span class="tag-chip tag-policy">⚡ 政策</span>
+            <span class="tag-chip tag-verify">✅ 已验 5 源 · 精选 2</span>
+          </div>
+          <p class="t5-desc">
+            国家发改委 6 月 26 日宣布，第三批以旧换新国补资金 <b>625 亿</b> 于 6 月 30 日前一次性下达，与第一批 810 亿、第二批 1380 亿合计 <b>2815 亿元</b>。截至 6 月 20 日，以旧换新累计销售额已突破 <b>1 万亿元</b>、惠及 <b>1.36 亿</b> 人次，国家财政补贴对消费的撬动比达 <b>1 : 10.3</b>。家电品类继续位列 8 大支持类目核心，但今年补贴框架更强调"<em>合规执行</em>"——前期个别地区出现的虚标价格、刷单套补、违规截留等问题被点名要求整改，地方执行口径预计趋严。
+          </p>
+          <div class="t5-data">
+            <div class="kv"><b>625 亿</b>第三批资金</div>
+            <div class="kv c"><b>1.36 亿</b>累计惠及人次</div>
+            <div class="kv"><b>1 : 10.3</b>财政撬动比</div>
+            <div class="kv c"><b>2815 亿</b>2026 累计</div>
+          </div>
+          <div class="top5-links">
+            <a href="https://jingji.cctv.cn/2026/06/26/ARTImgKTGniwm4K4ayjJQmKK260626.shtml" target="_blank" rel="noopener">央视网 · 经济</a>
+            <a href="http://news.cnr.cn/native/gd/kx/20260626/t20260626_527677703.shtml" target="_blank" rel="noopener">央广网</a>
+            <a href="https://36kr.com/newsflashes/3869673465189384" target="_blank" rel="noopener">36 氪快讯</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 银 · HL-2 AI+消费 -->
+      <div class="top5-card">
+        <div class="t5-num silver">02</div>
+        <div class="t5-body">
+          <div class="t5-head">
+            <div class="t5-title">8 部门《"AI + 消费"实施意见》17 条：智能扫拖、智能厨房进入"好房子"标配</div>
+            <span class="tag-chip tag-policy">⚡ 政策</span>
+            <span class="tag-chip tag-verify">✅ 已验 5 源 · 精选 2</span>
+          </div>
+          <p class="t5-desc">
+            商务部、国家发改委、工信部等 8 部门联合印发的《关于实施"人工智能 + 消费"行动的若干措施》于 6 月 22 日在商务部官网公开，全文 <b>5 个方面 17 条</b>。文件明确点名 <em>智能扫拖机器人、智能冰箱、智能厨房、智能家居</em> 纳入新建及改造住宅"好房子"配置目录，并提出在国补、绿色家电下乡等场景中向 AI 化产品倾斜。对小家电产业链的直接利好：清洁电器、智能厨电、智能照明、智能门窗安防等品类的 B 端（地产精装/适老化改造）通道被首次以政策形式打开，扫地机、洗碗机、集成灶头部品牌享受先发红利。
+          </p>
+          <div class="t5-data">
+            <div class="kv"><b>8 部门</b>联合发文</div>
+            <div class="kv c"><b>5 方面 17 条</b>政策颗粒度</div>
+            <div class="kv"><b>"好房子"</b>智能家电入标配</div>
+          </div>
+          <div class="top5-links">
+            <a href="http://www.xinhuanet.com/tech/20260623/c9b85d51a89b4ae8a15b5f8ac89bd0a9/c.html" target="_blank" rel="noopener">新华网 · 科技</a>
+            <a href="https://m.voc.com.cn/xhn/news/202606/32965020.html" target="_blank" rel="noopener">华声在线</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03 铜 · HL-3 石头 618 -->
+      <div class="top5-card">
+        <div class="t5-num bronze">03</div>
+        <div class="t5-body">
+          <div class="t5-head">
+            <div class="t5-title">石头科技 618 全平台销额 +23%，扫地机份额 35.73%、洗地机 27.22%</div>
+            <span class="tag-chip tag-hot">🔥 市场动态</span>
+            <span class="tag-chip tag-verify">✅ 已验 5 源 · 精选 2</span>
+          </div>
+          <p class="t5-desc">
+            石头科技 6 月 26 日发布 618 战报：全渠道销售额同比 <b>+23%</b>，扫地机器人国内份额 <b>35.73%</b>、洗地机 <b>27.22%</b>，双双稳居第一梯队。爆款 P20 Max 全平台累计 <b>32 万台</b>，G30 Space 探索版（机械臂版）热销带动客单价上行。渠道结构发生显著变化：<em>线下销额同比 +158%</em>，手持品类同比 <em>+421%</em>，意味着"清洁电器=纯电商"的旧叙事被改写——奥维云网 618 数据亦印证，清洁电器线下与线上双增长。这是石头近 3 年第一次在线下渠道呈现高斜率放量，对竞争对手在零售客流端的压力将明显上行。
+          </p>
+          <div class="t5-data">
+            <div class="kv"><b>+23%</b>全渠道销额</div>
+            <div class="kv c"><b>35.73%</b>扫地机份额</div>
+            <div class="kv"><b>27.22%</b>洗地机份额</div>
+            <div class="kv c"><b>+421%</b>手持品类增速</div>
+          </div>
+          <div class="top5-links">
+            <a href="http://imgs.xinhuanet.com/tech/20260626/fa3cc0e3269747af83a7a4572cee1fb0/c.html" target="_blank" rel="noopener">新华网 · 科技</a>
+            <a href="https://finance.eastmoney.com/a/202606263784574437.html" target="_blank" rel="noopener">东方财富 · 广州日报转载</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04 紫 · HL-4 科沃斯 618 -->
+      <div class="top5-card">
+        <div class="t5-num purple">04</div>
+        <div class="t5-body">
+          <div class="t5-head">
+            <div class="t5-title">科沃斯集团 618 总销 40.2 亿 +23%，T90 单系列 29 万台、添可线上线下双第一</div>
+            <span class="tag-chip tag-hot">🔥 市场动态</span>
+            <span class="tag-chip tag-verify">✅ 已验 3 源 · 精选 2</span>
+          </div>
+          <p class="t5-desc">
+            科沃斯集团 618 全周期总销售额 <b>40.2 亿</b>、同比 <b>+23%</b>，旗下科沃斯品牌扫地机 + 添可洗地机双双"全网第一"。其中 <em>滚筒活水洗地机器人占比 70%</em>，T90 系列累计 <b>29 万台</b>；添可芙万极客 <b>23 万台</b>，连续 <b>4 年</b> 蝉联洗地机全球第一。与石头数据合并看，<b>清洁电器赛道 CR2 已达 70% 左右</b>，头部加速放量、二线（小米米家、追觅、追光等）份额持续被压缩；同时滚筒、机械臂、活水自循环成为本轮产品军备竞赛主轴。
+          </p>
+          <div class="t5-data">
+            <div class="kv"><b>40.2 亿</b>618 总销</div>
+            <div class="kv c"><b>+23%</b>同比</div>
+            <div class="kv"><b>29 万台</b>T90 单系列</div>
+            <div class="kv c"><b>4 年</b>添可洗地机全球第一</div>
+          </div>
+          <div class="top5-links">
+            <a href="https://qiye.chinadaily.com.cn/a/202606/22/WS6a38dd07a310d709c2fb9582.html" target="_blank" rel="noopener">中国日报 · 企业</a>
+            <a href="https://cj.sina.cn/articles/view/7857141524/1d452771401903fqms" target="_blank" rel="noopener">新浪财经</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 模块三·深度 ==================== -->
+  <section class="section">
+    <div class="section-head">
+      <span class="sec-icon cyan">🎯</span>
+      <span class="sec-num">03</span>
+      <span class="sec-title">深度 · 8 分钟读</span>
+      <span class="sec-count">3 条</span>
+    </div>
+
+    <!-- DEEP-1 -->
+    <div class="deep-card">
+      <div class="deep-title">出口替代内销：海外或成 2026 下半年小家电基本盘</div>
+
+      <div class="deep-block">
+        <span class="deep-label cyan">「核心摘要」</span>
+        <div class="deep-summary">
+          2026 年 1-5 月，国内 <b>家电零售额累计 -6.9%</b>，线上空调销额 -24.65%、电视 -14.02%；但同期 <b>家电出口量 +4.1%、金额 +4.3%</b>，对德、法、西、俄及东盟增幅普遍超 <b>20%</b>，移动空调对欧 <b>+40%</b>、制冰机对欧 <b>+70%</b>。"内冷外热"的剪刀差已是结构性事实，而非短期波动。
+        </div>
+      </div>
+
+      <div class="deep-block">
+        <span class="deep-label purple">「深度解读」</span>
+        <div class="deep-long">
+          <p>背后是两条线：① 欧美极端气候（厄尔尼诺/拉尼娜年）推动制冷小家电（移动空调、便携制冰机、桌面冰箱）需求爆发；② 国内品牌借助跨境电商完成对低线价位段的占领。但风险点同样集中在 <b>2026/7/1 欧盟取消 150 € 免税法案</b> 生效后，46 亿件低值包裹将集体面临 3-5 € / 件的额外成本，意味着小件低单价 SKU 出海经济性短期承压。</p>
+        </div>
+      </div>
+
+      <div class="deep-judge">
+        <b>趋势研判 ｜</b> 头部品牌走"<b>高客单价 + 海外仓</b>"路线者更受益、白牌跨境店铺承压。
+      </div>
+
+      <div class="deep-foot">
+        <a href="https://finance.cctv.com/2026/06/26/ARTIj6yAZhPL5yRxBXJryc3c260626.shtml" target="_blank" rel="noopener">央视财经</a>
+        <a href="http://m.163.com/dy/article/L01LQV4105118A6A.html" target="_blank" rel="noopener">网易 · 亿邦动力</a>
+        <a href="https://c.m.163.com/news/a/L01A4UMR0538U1ZG.html" target="_blank" rel="noopener">网易（欧盟法案）</a>
+      </div>
+    </div>
+
+    <!-- DEEP-2 -->
+    <div class="deep-card">
+      <div class="deep-title">国补普惠 vs 厨房小家电量价剪刀差：政策刺激为何失灵于"早餐机一代"</div>
+
+      <div class="deep-block">
+        <span class="deep-label cyan">「核心摘要」</span>
+        <div class="deep-summary">
+          第三批 625 亿国补已在路上，但厨房小家电 Q1 数据并不乐观：<b>零售额 160.3 亿、销量 -12%、均价 +14.9%</b>，典型的"<b>量缩价升</b>"——靠涨价撑住盘子。其中 <b>空气炸锅 Q1 销量 -39%、销额 -44%</b>，全品类几乎崩盘式下滑；与此对照，蒸汽集成空气炸锅 份额从 2023 年 30% 升至 2025 双 11 的 <b>67%</b>，结构升级在内部完成，但总量蛋糕没做大。
+        </div>
+      </div>
+
+      <div class="deep-block">
+        <span class="deep-label purple">「深度解读」</span>
+        <div class="deep-long">
+          <p>原因是 ① 国补主力流向大家电（空冰洗+彩电+厨电四件套），小家电单价低、补贴杠杆有限；② 早期网红品类（空气炸锅、酸奶机、咖啡机）正在度过新鲜感曲线尾部，缺乏新增量入口；③ 制冰机、营养锅、低糖电饭煲等 <em>新场景品类</em> 仍在渗透早期——<b>618 制冰机渗透率从 8.7% 飙升至 20.1%</b>，是少数亮点。</p>
+        </div>
+      </div>
+
+      <div class="deep-judge">
+        <b>趋势研判 ｜</b> 结论：<b>政策 ≠ 销量</b>，需要新场景、新功能而非简单返券。
+      </div>
+
+      <div class="deep-foot">
+        <a href="https://www.cet.com.cn/xwsd/10416133.shtml" target="_blank" rel="noopener">中国经济新闻网</a>
+        <a href="https://wap.stockstar.com/detail/RB2026062500042069" target="_blank" rel="noopener">证券之星</a>
+        <a href="https://finance.cctv.com/2026/06/26/ARTIj6yAZhPL5yRxBXJryc3c260626.shtml" target="_blank" rel="noopener">央视财经（制冰机）</a>
+      </div>
+    </div>
+
+    <!-- DEEP-3 -->
+    <div class="deep-card">
+      <div class="deep-title">清洁电器 CR2 = 70%：石头放量 vs 追觅"700 亿估值 + 战略收缩"</div>
+
+      <div class="deep-block">
+        <span class="deep-label cyan">「核心摘要」</span>
+        <div class="deep-summary">
+          本周清洁电器赛道呈现"两极对照"：石头 618 全平台 +23%，科沃斯集团 40.2 亿，<b>双寡头合计份额逼近 70%</b>，行业 CR2 已是消费电子级别集中度。但与之并列的，是追觅的另一面新闻——6 月 18-19 日，追觅官宣 <b>200+ BU 收缩为 4 大板块</b>（智能家庭清洁 / 户外庭院 / 智慧出行 / 具身智能），暂停手机和汽车的商业化落地、转入研究院体系，人员优化约 <b>12%</b>。
+        </div>
+      </div>
+
+      <div class="deep-block">
+        <span class="deep-label purple">「深度解读」</span>
+        <div class="deep-long">
+          <p>这是一个典型的"<b>明升暗降</b>"信号：一方面追觅 Pre-IPO 估值传闻 <b>700 亿</b>，扫地机海外营收占比 <b>80%</b>，海外是绝对粮仓；另一方面新业务全线刹车，意味着资本市场预期已从"无边界扩张"切换到"基本盘聚焦 + 海外利润兑现"。对比下，科沃斯走"集团军生态"、石头走"单品线+全球化"，三种打法将在 H2 进入正面 PK。</p>
+        </div>
+      </div>
+
+      <div class="deep-judge">
+        <b>趋势研判 ｜</b> 对小家电而言，扫地机已结束"<b>概念扩散期</b>"，进入"<b>现金流兑现期</b>"。
+      </div>
+
+      <div class="deep-foot">
+        <a href="http://finance.sina.cn/2026-06-23/detail-iniekvat8747189.d.html" target="_blank" rel="noopener">新浪财经</a>
+        <a href="https://qiye.chinadaily.com.cn/a/202606/22/WS6a38dd07a310d709c2fb9582.html" target="_blank" rel="noopener">中国日报（科沃斯对照）</a>
+        <a href="http://imgs.xinhuanet.com/tech/20260626/fa3cc0e3269747af83a7a4572cee1fb0/c.html" target="_blank" rel="noopener">新华网（石头对照）</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ==================== Footer ==================== -->
+  <div class="footer">
+    <div class="row" style="justify-content:center;margin-bottom:0">
+      <span><b>行业洞察助理 / Industry Insight Assistant</b> · 生成时间 2026-06-26</span>
+    </div>
+    <div class="row" style="justify-content:center;margin-top:8px">
+      <span style="font-size:11px;color:var(--text3);opacity:0.65;letter-spacing:0.3px">© 2026 JianYi · MIT License</span>
+    </div>
+  </div>
+
+  </section>
+
+<!--
+  ====================================================================
+  行业洞察助理 (Industry Insight Assistant)
+  © 2026 JianYi
+
+  作者 Author    : JianYi
+  联系 Contact   : GitHub Issues — https://github.com/James-Fang1/industry-insight-assistant/issues
+  协议 License   : MIT License
+
+  本简报由「行业洞察助理」技能生成。
+  This briefing was generated by the Industry Insight Assistant skill.
+  ====================================================================
+-->
+
+</div>
+</body>
+</html>
